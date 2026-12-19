@@ -1,0 +1,127 @@
+.snow-crm {
+	container-type: inline-size;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 18px;
+	padding: clamp(10px, 2vw, 24px);
+	background: var(--color-background-1);
+	color: var(--color-black);
+	font:
+		14px / 1.5 var(--font-sans),
+		sans-serif;
+	border: 1px solid var(--color-black-10);
+	border-radius: 20px;
+	color-scheme: light;
+}
+.snow-crm[data-theme="dark"] {
+	color-scheme: dark;
+}
+.snow-crm .sc-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+.snow-crm h2,
+.snow-crm h3 {
+	margin: 0;
+	font:
+		bold 16px / 1.4 var(--font-sans),
+		sans-serif;
+}
+.snow-crm h2 {
+	font-size: 22px;
+}
+.snow-crm .sc-board {
+	display: grid;
+	gap: 12px;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.snow-crm section {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	padding: 12px;
+	border-radius: 16px;
+	background: var(--color-background-2);
+	overflow-wrap: anywhere;
+}
+.snow-crm section:nth-child(2) {
+	background: var(--color-color-1);
+	color: var(--color-static-black);
+}
+.snow-crm section:nth-child(3) {
+	background: var(--color-color-2);
+	color: var(--color-static-black);
+}
+.snow-crm section > div:not(.sc-row) {
+	background: var(--color-background-1);
+	color: var(--color-black);
+	padding: 16px;
+}
+.snow-crm p {
+	margin: 4px 0 16px;
+}
+.snow-crm .sc-stage {
+	position: relative;
+	width: 100%;
+	min-width: 0;
+}
+.snow-crm .sc-stage::after {
+	content: "";
+	position: absolute;
+	inset-inline-end: 14px;
+	top: 50%;
+	width: 8px;
+	height: 8px;
+	border: solid currentColor;
+	border-width: 0 1.5px 1.5px 0;
+	transform: translateY(-70%) rotate(45deg);
+	pointer-events: none;
+}
+.snow-crm select {
+	display: block;
+	appearance: none;
+	box-sizing: border-box;
+	width: 100%;
+	min-width: 0;
+	font: inherit;
+	color: var(--color-black);
+	background: var(--color-background-1);
+	border: 1px solid var(--color-black-10);
+	border-radius: 8px;
+	padding-block: 8px;
+	padding-inline: 12px 36px;
+}
+.snow-crm select:focus {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+@media (forced-colors: active) {
+	.snow-crm select {
+		appearance: auto;
+		padding-inline-end: 8px;
+	}
+	.snow-crm .sc-stage::after {
+		display: none;
+	}
+}
+@container (max-width: 740px) {
+	.snow-crm .sc-board {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+.snow-crm .sc-search {
+	flex: 1 1 220px;
+	min-width: 0;
+}
+.snow-crm input::placeholder {
+	color: var(--color-black-80);
+	opacity: 1;
+}
+.snow-crm [role="status"] {
+	font-size: 16px;
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+}

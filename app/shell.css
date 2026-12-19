@@ -1,0 +1,75 @@
+body {
+	margin: 0;
+	background: #f4f6fb;
+	color: #17191e;
+	font:
+		14px / 1.5 system-ui,
+		sans-serif;
+}
+.shell {
+	margin: auto;
+	width: min(1140px, 96%);
+	padding: 24px 0;
+}
+.bar,
+.shell > footer {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+	padding: 0 6px 20px;
+}
+.bar strong {
+	font-size: 20px;
+	letter-spacing: -0.7px;
+}
+.bar nav {
+	display: flex;
+	background: white;
+	border-radius: 16px;
+	padding: 4px;
+}
+.bar nav a {
+	padding: 9px 16px;
+	border-radius: 12px;
+	text-decoration: none;
+	color: inherit;
+}
+.bar a[aria-current] {
+	background: #18191c;
+	color: white;
+}
+.shell > main {
+	border-radius: 20px;
+	background: white;
+	box-shadow: 0 10px 40px #17224109;
+}
+.shell > footer {
+	padding-top: 20px;
+	color: #505663;
+}
+.shell > footer a {
+	text-decoration: underline;
+}
+@media (max-width: 500px) {
+	.bar nav a {
+		padding: 8px 12px;
+	}
+}
+@media (prefers-color-scheme: dark) {
+	body {
+		background: #121315;
+		color: #fafafa;
+	}
+	.bar nav {
+		background: #2b2c2f;
+	}
+	.bar a[aria-current] {
+		background: white;
+		color: black;
+	}
+	.shell > footer {
+		color: #d8d8dd;
+	}
+}
