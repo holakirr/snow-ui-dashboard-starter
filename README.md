@@ -2,7 +2,7 @@
 
 Three working screens in a free Next.js App Router project. Filter store orders, move deals through a CRM pipeline and edit workspace roles. Built with TypeScript and [Snow UI](https://github.com/holakirr/snow-ui).
 
-[Open in StackBlitz](https://stackblitz.com/github/holakirr/snow-ui-dashboard-starter) · [Open in CodeSandbox](https://codesandbox.io/p/github/holakirr/snow-ui-dashboard-starter) · [Deploy on Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fholakirr%2Fsnow-ui-dashboard-starter)
+[Download ZIP](https://github.com/holakirr/snow-ui-dashboard-starter/archive/refs/heads/main.zip) · [Deploy on Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fholakirr%2Fsnow-ui-dashboard-starter)
 
 ![Filtering orders, moving a deal and switching billing periods in light and dark themes](preview/tour.gif)
 
