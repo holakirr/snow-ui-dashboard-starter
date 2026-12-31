@@ -2,6 +2,8 @@
 
 Three working screens in a free Next.js App Router project. Filter store orders, move deals through a CRM pipeline and edit workspace roles. Built with TypeScript and [Snow UI](https://github.com/holakirr/snow-ui).
 
+[**Try the live store dashboard**](https://pro.snow-ui.holakirr.com/react/commerce#via-dashboard-starter). Choose **Packing** and search for **1084** to find the $56 order. Switch to **Pro · Commerce** to compare the two dashboards.
+
 [Download ZIP](https://github.com/holakirr/snow-ui-dashboard-starter/archive/refs/heads/main.zip) · [Deploy on Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fholakirr%2Fsnow-ui-dashboard-starter)
 
 ![Filtering orders, moving a deal and switching billing periods in light and dark themes](preview/tour.gif)
@@ -29,4 +31,4 @@ Sample data lives inside each component. Changes reset on reload. No API keys, d
 
 Start with the data arrays in the component files and the CSS beside each one. Edit the shared navigation in [app/navigation.tsx](app/navigation.tsx).
 
-[Build a custom dashboard](https://pro.snow-ui.holakirr.com/builder#via-github) or [explore additional paid layouts in Snow UI Pro](https://pro.snow-ui.holakirr.com/#via-github). This starter is MIT licensed and runs independently of Pro.
+This starter is MIT licensed and runs independently of Snow UI Pro.
